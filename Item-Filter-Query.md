@@ -16,9 +16,12 @@ ALT+F opens filter window, type queries there and matching items in any inventor
  - **has:**_txt_**<**_x_ will search for items that contain exactly _x_ of _txt_
  - example: **has:**_oatmeal_**+**_3.5_ will highlight any bag with atleast 3.5kg of oatmeal
 * Food search
- - **heal:**
+ - **heal:** supports _all_ and _any_, like gobble search
 * Gobble search
  - **gob:**
+ - **gob:bbile>3<** - will highlight all food with lower end gobble value more than 3 points to black bile
+ - **gob:any+5>** - will highlight all food with high end gobble value atleast than 5 points to any bile
+ - **gob:all+5=** - will highlight all food with average gobble value atleast than 5 points in all biles
 * Inspirational search
  - **xp:**
 * Alchemy search
